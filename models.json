@@ -1,0 +1,176 @@
+{
+    "version":  "2026.12.06-1",
+    "fingerprint":  "a51e24095e8aa399",
+    "packs":  3,
+    "files":  16,
+    "sizeBytes":  355135411,
+    "publishedAt":  "2026-12-06T16:29:13+08:00",
+    "entries":  [
+                    {
+                        "path":  "asr/asr-streaming/bpe.vocab",
+                        "size":  12564,
+                        "sha256":  "d0b642f3a2eacd5fadefdeff9e0e1358cab729647cbb7fe58cf738e1f7407029",
+                        "parts":  [
+                                      "asr/asr-streaming/bpe.vocab"
+                                  ]
+                    },
+                    {
+                        "path":  "asr/asr-streaming/decoder-epoch-99-avg-1.onnx",
+                        "size":  13876452,
+                        "sha256":  "2e3b5ec371f8899ee6acd829fd753ba45772df57a91bdf37cde3136354e7db7d",
+                        "parts":  [
+                                      "asr\\asr-streaming/decoder-epoch-99-avg-1.onnx.001",
+                                      "asr\\asr-streaming/decoder-epoch-99-avg-1.onnx.002"
+                                  ]
+                    },
+                    {
+                        "path":  "asr/asr-streaming/encoder-epoch-99-avg-1.int8.onnx",
+                        "size":  181895032,
+                        "sha256":  "8fa764187a261844f859d7143ebaa563af5d10adfece4c18a8f414c88cba2a9b",
+                        "parts":  [
+                                      "asr\\asr-streaming/encoder-epoch-99-avg-1.int8.onnx.001",
+                                      "asr\\asr-streaming/encoder-epoch-99-avg-1.int8.onnx.002",
+                                      "asr\\asr-streaming/encoder-epoch-99-avg-1.int8.onnx.003",
+                                      "asr\\asr-streaming/encoder-epoch-99-avg-1.int8.onnx.004",
+                                      "asr\\asr-streaming/encoder-epoch-99-avg-1.int8.onnx.005",
+                                      "asr\\asr-streaming/encoder-epoch-99-avg-1.int8.onnx.006",
+                                      "asr\\asr-streaming/encoder-epoch-99-avg-1.int8.onnx.007",
+                                      "asr\\asr-streaming/encoder-epoch-99-avg-1.int8.onnx.008",
+                                      "asr\\asr-streaming/encoder-epoch-99-avg-1.int8.onnx.009",
+                                      "asr\\asr-streaming/encoder-epoch-99-avg-1.int8.onnx.010",
+                                      "asr\\asr-streaming/encoder-epoch-99-avg-1.int8.onnx.011",
+                                      "asr\\asr-streaming/encoder-epoch-99-avg-1.int8.onnx.012",
+                                      "asr\\asr-streaming/encoder-epoch-99-avg-1.int8.onnx.013",
+                                      "asr\\asr-streaming/encoder-epoch-99-avg-1.int8.onnx.014",
+                                      "asr\\asr-streaming/encoder-epoch-99-avg-1.int8.onnx.015",
+                                      "asr\\asr-streaming/encoder-epoch-99-avg-1.int8.onnx.016",
+                                      "asr\\asr-streaming/encoder-epoch-99-avg-1.int8.onnx.017",
+                                      "asr\\asr-streaming/encoder-epoch-99-avg-1.int8.onnx.018",
+                                      "asr\\asr-streaming/encoder-epoch-99-avg-1.int8.onnx.019",
+                                      "asr\\asr-streaming/encoder-epoch-99-avg-1.int8.onnx.020",
+                                      "asr\\asr-streaming/encoder-epoch-99-avg-1.int8.onnx.021",
+                                      "asr\\asr-streaming/encoder-epoch-99-avg-1.int8.onnx.022"
+                                  ]
+                    },
+                    {
+                        "path":  "asr/asr-streaming/joiner-epoch-99-avg-1.onnx",
+                        "size":  12833618,
+                        "sha256":  "5f2adc585dd1bec6421c8bb8660d2a73fc8b9ceb24491ef51399ba2a2f0fc31b",
+                        "parts":  [
+                                      "asr\\asr-streaming/joiner-epoch-99-avg-1.onnx.001",
+                                      "asr\\asr-streaming/joiner-epoch-99-avg-1.onnx.002"
+                                  ]
+                    },
+                    {
+                        "path":  "asr/asr-streaming/tokens.txt",
+                        "size":  56317,
+                        "sha256":  "a8e0e4ec53810e433789b54a5c0134a7eaa2ffca595a6334d54c00da858841d3",
+                        "parts":  [
+                                      "asr/asr-streaming/tokens.txt"
+                                  ]
+                    },
+                    {
+                        "path":  "core/kws-zh-en/decoder-epoch-13-avg-2-chunk-16-left-64.onnx",
+                        "size":  759829,
+                        "sha256":  "63a22dd60f40fff082ac3e09afa507f6787da36df76ded2fbe145fa233e22c21",
+                        "parts":  [
+                                      "core/kws-zh-en/decoder-epoch-13-avg-2-chunk-16-left-64.onnx"
+                                  ]
+                    },
+                    {
+                        "path":  "core/kws-zh-en/en.phone",
+                        "size":  3330061,
+                        "sha256":  "f7000ec3a90544c0c7c16090d8951779c2b322e14dad5006290f498567d439ea",
+                        "parts":  [
+                                      "core/kws-zh-en/en.phone"
+                                  ]
+                    },
+                    {
+                        "path":  "core/kws-zh-en/encoder-epoch-13-avg-2-chunk-16-left-64.int8.onnx",
+                        "size":  4599656,
+                        "sha256":  "408bbd740838c42d5bf6d1c5b80b3c88b616c7860b92d980328b5b068c76ae48",
+                        "parts":  [
+                                      "core/kws-zh-en/encoder-epoch-13-avg-2-chunk-16-left-64.int8.onnx"
+                                  ]
+                    },
+                    {
+                        "path":  "core/kws-zh-en/joiner-epoch-13-avg-2-chunk-16-left-64.int8.onnx",
+                        "size":  86629,
+                        "sha256":  "190d4067b4cc20b72a42a1916e69d92052000fb7051a427ebb1bc72a69207dc1",
+                        "parts":  [
+                                      "core/kws-zh-en/joiner-epoch-13-avg-2-chunk-16-left-64.int8.onnx"
+                                  ]
+                    },
+                    {
+                        "path":  "core/kws-zh-en/tokens.txt",
+                        "size":  1928,
+                        "sha256":  "2d3f32311f9b692b964da3c90e830258d3e78e013cb0c992dbfb15cd5a1a71b0",
+                        "parts":  [
+                                      "core/kws-zh-en/tokens.txt"
+                                  ]
+                    },
+                    {
+                        "path":  "core/tts/espeak-ng-data.zip",
+                        "size":  9003352,
+                        "sha256":  "13401227c1d7a871e9ca1e4dcc4e08af258b923c8e68b8212b3798db9ea419ca",
+                        "parts":  [
+                                      "core\\tts/espeak-ng-data.zip.001",
+                                      "core\\tts/espeak-ng-data.zip.002"
+                                  ]
+                    },
+                    {
+                        "path":  "core/tts/model.onnx",
+                        "size":  63201423,
+                        "sha256":  "04234ec24907e9efa7e153669e07d4e0cf6d260adc005323aa929386dae53f86",
+                        "parts":  [
+                                      "core\\tts/model.onnx.001",
+                                      "core\\tts/model.onnx.002",
+                                      "core\\tts/model.onnx.003",
+                                      "core\\tts/model.onnx.004",
+                                      "core\\tts/model.onnx.005",
+                                      "core\\tts/model.onnx.006",
+                                      "core\\tts/model.onnx.007",
+                                      "core\\tts/model.onnx.008"
+                                  ]
+                    },
+                    {
+                        "path":  "core/tts/tokens.txt",
+                        "size":  907,
+                        "sha256":  "2619c1a9de1bcf928162f40c583caf39368cfd6b2340c7bcad51dc634411ec36",
+                        "parts":  [
+                                      "core/tts/tokens.txt"
+                                  ]
+                    },
+                    {
+                        "path":  "core/vad/silero_vad.onnx",
+                        "size":  2327524,
+                        "sha256":  "2623a2953f6ff3d2c1e61740c6cdb7168133479b267dfef114a4a3cc5bdd788f",
+                        "parts":  [
+                                      "core/vad/silero_vad.onnx"
+                                  ]
+                    },
+                    {
+                        "path":  "tts-en/tts/en/model.onnx",
+                        "size":  63149198,
+                        "sha256":  "4ba07d8549906668ee855fd9abf9faf66c5db74742712ff026a159f7277fca9f",
+                        "parts":  [
+                                      "tts-en\\tts\\en/model.onnx.001",
+                                      "tts-en\\tts\\en/model.onnx.002",
+                                      "tts-en\\tts\\en/model.onnx.003",
+                                      "tts-en\\tts\\en/model.onnx.004",
+                                      "tts-en\\tts\\en/model.onnx.005",
+                                      "tts-en\\tts\\en/model.onnx.006",
+                                      "tts-en\\tts\\en/model.onnx.007",
+                                      "tts-en\\tts\\en/model.onnx.008"
+                                  ]
+                    },
+                    {
+                        "path":  "tts-en/tts/en/tokens.txt",
+                        "size":  921,
+                        "sha256":  "87c8ef66eae5473ed0cc0366b3964c736ca6c5f676c979522ea31234e47430b9",
+                        "parts":  [
+                                      "tts-en/tts/en/tokens.txt"
+                                  ]
+                    }
+                ]
+}
